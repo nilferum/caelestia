@@ -1,3 +1,4 @@
 {
-  "themes": ["./caelestia"]
+  "themes": ["./caelestia"],
+  "plugins": ["https://downloads.wordpress.org/plugin/show-current-template.zip"]
 }

@@ -3,12 +3,19 @@
   "private": true,
   "author": "george",
   "license": "GPL-2.0-or-later",
-  "description": "架空の市立プラネタリウム、WordPress + Docker Desktop(on WSL) + wp-envで制作",
+  "description": "架空の市立プラネタリウムのWordPressテーマ",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/nilferum/caelestia.git"
   },
+  "scripts": {
+    "start": "wp-env start",
+    "stop": "wp-env stop",
+    "sass": "sass caelestia/scss:caelestia/assets/css --no-source-map --style=compressed",
+    "sass:watch": "sass --watch caelestia/scss:caelestia/assets/css --no-source-map"
+  },
   "devDependencies": {
-    "@wordpress/env": "^12.3.0"
+    "@wordpress/env": "^12.3.0",
+    "sass": "^1.109.0"
   }
 }

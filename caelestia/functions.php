@@ -32,3 +32,32 @@ function caelestia_setup() {
 }
 
 add_action( 'after_setup_theme', 'caelestia_setup' );
+
+function caelestia_register_post_type( $name, $label, $icon ) {
+    register_post_type(
+        $name,
+        array(
+            'labels'        => array(
+                'name'          => $label,
+                'menu_name'     => $label . 'の投稿',           // メニューから確認すると、｢投稿｣｢プログラム｣｢イベント｣｢メディア｣｢固定ページ｣...と続いて紛らわしいので追加
+            ),
+            'public'        => true,
+            'has_archive'   => true,
+            'show_in_rest'  => true,
+            'menu_position' => 5,
+            'menu_icon'     => $icon,
+            'supports'      => array( 'title', 'editor', 'thumbnail' ),
+            'rewrite'       => array(
+                'slug'          => $name,
+                'with_front'    => false,
+            ),
+        )
+    );
+}
+
+function caelestia_register_post_types() {
+    caelestia_register_post_type( 'program', 'プログラム', 'dashicons-star-filled' );
+    caelestia_register_post_type( 'event', 'イベント', 'dashicons-calendar-alt' );
+}
+
+add_action( 'init', 'caelestia_register_post_types' );

@@ -2,7 +2,7 @@
 架空の市立天文科学館のWordPressテーマ(制作中)。
 
 # Links
-- Notion (情報設計、作業記録)
+- [Notion](https://short-holiday-bbb.notion.site/INDEX-433373856dcf81869895c5ddd30bc63c) (情報設計、作業記録)
 - [Figma](https://www.figma.com/design/Zgj8xgKPe4zzcVdr6ku1O5/caelestia) (デザイン)
 
 # Requirements

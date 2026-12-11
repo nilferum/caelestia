@@ -1,5 +1,9 @@
 # Caelestia
-架空の市立プラネタリウムのWordPressテーマ(制作中)。
+架空の市立天文科学館のWordPressテーマ(制作中)。
+
+# Links
+- Notion (情報設計、作業記録)
+- [Figma](https://www.figma.com/design/Zgj8xgKPe4zzcVdr6ku1O5/caelestia) (デザイン)
 
 # Requirements
 - Node.js 26
